@@ -39,15 +39,15 @@ The PDS4 DocBook XML file is generated using the following steps.
 Human readable versions of the PDS4 Data Dictionary can be produced using the Oxygen XML Editor (https://www.oxygenxml.com/xml_editor/xml_schema.html) using the following steps
 
 * Start the Oxygen XML Editor
-* Under “File”, use “Open” to load the PDS4 DocBook XML file into the editor.
+* Go to `File` -> `Open` to load the PDS4 DocBook XML file into the editor.
 * On the editors icon ribbon, click on the “Wrench” icon (Configuration Transformation Scenarios).
 * Check one or more document format(s).
-  * DocBook HTML – Produces the PDS4 Data Dictionary in HTML format.
-DocBook PDF – Produces the PDS4 Data Dictionary in PDF format.
-DocBook WebHelp Classic - Produces the PDS4 Data Dictionary in a Wiki format. 
-  * The resulting document files are written to the `output` subdirectory under the directory containing the DocBook XML file. For each document format chosen, a subdirectory is then created under the `output` directory, for example, `output/html/`. 
+  * **DocBook HTML** – Produces the PDS4 Data Dictionary in HTML format.
+  * **DocBook PDF** – Produces the PDS4 Data Dictionary in PDF format.
+  * **DocBook WebHelp Classic** - Produces the PDS4 Data Dictionary in a Wiki format. 
+* The resulting document files are written to the `output` subdirectory under the directory containing the DocBook XML file. For each document format chosen, a subdirectory is then created under the `output` directory, for example, `output/html/`. 
 
-**Warning: Due the large size of the DocBook XML file, the Oxygen generation of the Data Dictionary document takes significant time and memory, especially for several LDDs are submitted. If an "out of memory" error results, the maximum heap size will need to be increased. (Adjust heap memory in Options -> Preferences -> XML -> XSLT-FO-XQuery -> FO Processors).**
+_**Warning: Due the large size of the DocBook XML file, the Oxygen generation of the Data Dictionary document takes significant time and memory, especially for several LDDs are submitted. If an "out of memory" error results, the maximum heap size will need to be increased. (Adjust heap memory in Options -> Preferences -> XML -> XSLT-FO-XQuery -> FO Processors).**_
  
 
 # Producing the Documents (Pandoc - HTML only)
