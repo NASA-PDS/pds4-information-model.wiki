@@ -2,8 +2,9 @@
 1. Log into the AWS Console: https://goto.jpl.nasa.gov/awsconsole
 2. Select am-neptune-notebook-user under Account: pdscloud and Sign In
 3. Go to the AWS Neptune Console and click Notebooks
-4. Select `aws-neptune-pds4-im` notebook
-5. Select `Open Notebook` in top right corner
+4. Select region 'oregon' on the top-right
+5. Select `aws-neptune-pds4-im` notebook
+6. Select `Open Notebook` in top right corner
 
 ## Create New Notebook
 1. Follow `Accessing Neptune` steps above
